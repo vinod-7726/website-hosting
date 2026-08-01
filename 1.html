@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slider</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="2.css">
+</head>
+
+<body>
+  <div class="slider-container swiper">
+    <div class="slider-wrapper swiper-wrapper">
+      <div class="slider-item swiper-slide">
+        <div class="slider-content">
+          <h3 class="slide-subtitle">Slide 1</h3>
+          <h2 class="slide-title">Lorem ipsum dolor sit amet consectetur adipisicing elit.</h2>
+          <p class="slide-descripition">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi quidem
+            nesciunt voluptatem?</p>
+          <a href="#" class="slide-button"><span>Learn More</span></a>
+        </div>
+      </div>
+
+      <div class="slider-item swiper-slide">
+        <div class="slider-content">
+          <h3 class="slide-subtitle">Slide 2</h3>
+          <h2 class="slide-title">Lorem ipsum dolor sit amet consectetur adipisicing elit.</h2>
+          <p class="slide-descripition">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi quidem
+            nesciunt voluptatem?</p>
+          <a href="#" class="slide-button"><span>Learn More</span></a>
+        </div>
+      </div>
+
+      <div class="slider-item swiper-slide">
+        <div class="slider-content">
+          <h3 class="slide-subtitle">Slide 3</h3>
+          <h2 class="slide-title">Lorem ipsum dolor sit amet consectetur adipisicing elit.</h2>
+          <p class="slide-descripition">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi quidem
+            nesciunt voluptatem?</p>
+          <a href="#" class="slide-button"><span>Learn More</span></a>
+        </div>
+      </div>
+      <!-- add more slides as needed -->
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script>
+    const swiper = new Swiper('.slider-container', {  /* fixed selector */
+      effect: "fade",
+      speed: 1300
+    });
+  </script>
+</body>
+
+</html>
